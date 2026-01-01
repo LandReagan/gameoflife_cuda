@@ -1,0 +1,28 @@
+# Build directory (Ne jamais commiter ça !)
+build/
+bin/
+lib/
+
+# CMake artifacts
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# VS Code directory (Optionnel : vous pouvez garder tasks.json/launch.json si vous voulez)
+.vscode/
+*.code-workspace
+
+# Compiled Object files
+*.o
+*.obj
+
+# Executable (Le nom défini dans CMakeLists.txt)
+GameOfLife
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# CUDA specific
+*.cu.o
